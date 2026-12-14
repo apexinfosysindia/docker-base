@@ -11,15 +11,15 @@ schema_version: 1
 repo: docker-base
 upstream:
   url: https://github.com/home-assistant/docker-base
-  ref: 2026.11.0
-  sha: 7d9ba088153e553eb364a586bd9c6f814e19166c
+  ref: 2026.11.1
+  sha: caefff38338240320733944c8de19f4a6d0cc72b
 apexos:
   version: 0.1.1-dev
   channel: dev
-packaged: '2026-11-15'
+packaged: '2026-12-14'
 build_pipeline:
   org: apexinfosysindia
-  commit: 4098d29758ea6659efea2083b088f1b774dc9e90
+  commit: d13cda213fbed42f1c0b439b742110a3dc43d234
 engine: python
 src_subdir: .
 patches: []
