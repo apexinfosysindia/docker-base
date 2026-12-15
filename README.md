@@ -1,7 +1,7 @@
-# ApexOS Base Images
+# Lareton Base Images
 
-These base images are designed as Docker base images for use with building ApexOS containers and apps (formerly known as add-ons).
-It is recommended to use these as a base for your own ApexOS apps.
+These base images are designed as Docker base images for use with building Lareton containers and apps (formerly known as add-ons).
+It is recommended to use these as a base for your own Lareton apps.
 
 Using these images as a base for other Docker projects is, however, not recommended.
 
@@ -9,7 +9,7 @@ The images include [S6-Overlay](https://github.com/just-containers/s6-overlay), 
 
 ## Supported architectures
 
-Images are built for all platforms officially supported by ApexOS, which are `amd64` and `arm64`.
+Images are built for all platforms officially supported by Lareton, which are `amd64` and `arm64`.
 
 Beginning with the 2026.03.1 release, all images are published as multi-arch images for these platforms. The old architecture-prefixed images (`aarch64-*`, `amd64-*`) are still available but preferably the multi-arch images should be used.
 
@@ -96,7 +96,7 @@ docker buildx build \
   ubuntu/
 ```
 
-Python 3.14 image, using the ApexOS Alpine 3.24 base image from GHCR:
+Python 3.14 image, using the Lareton Alpine 3.24 base image from GHCR:
 
 ```bash
 docker buildx build \
