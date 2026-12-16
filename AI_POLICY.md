@@ -1,6 +1,6 @@
-# Apex Infosys India - AI Policy
+# Lareton Technologies - AI Policy
 
-We support using AI (i.e., LLMs) as tools when contributing to Apex Infosys India projects. However, you are responsible for any contributions you submit, and we are responsible for any contributions we merge and release. We hold a high bar for all contributions to our projects.
+We support using AI (i.e., LLMs) as tools when contributing to Lareton Technologies projects. However, you are responsible for any contributions you submit, and we are responsible for any contributions we merge and release. We hold a high bar for all contributions to our projects.
 
 Our maintainers dedicate their time and expertise to reviewing contributions. Submitting AI-generated content that you have not personally reviewed and understood wastes that time and will not be accepted.
 
@@ -41,5 +41,5 @@ Contributions that do not follow this policy will be closed. Repeated violations
 ---
 
 The canonical version of this policy is published at
-<https://developers.apexinfosys.in/docs/ai_policy>. In case of differences,
+<https://developers.lareton.com/docs/ai_policy>. In case of differences,
 the published version applies.
